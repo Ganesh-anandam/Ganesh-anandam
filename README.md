@@ -21,16 +21,18 @@ I'm a freelance software engineer and MCA graduate (BMS Institute of Technology 
 
 ## Selected projects
 
+Independently developed personal projects. Live applications are available to explore where linked; source code for proprietary projects remains private.
+
 | Project | Engineering focus | Explore |
 | --- | --- | --- |
-| **Soil2Satellite** | Crop-rotation decision support using NASA Earth observations, SoilGrids, explainable scoring, FastAPI and Next.js. | [Demo](https://soil2satellite.ganeshanandam.space/) |
-| **SriBodh** | Gamified GATE CS learning platform in development, with interactive operating systems learning experiences and automated tests. | Private development |
-| **VitalForge PreventPath 360** | Preventive healthcare decision-support prototype with explainable care-gap rules, consent-aware outreach and evaluation using synthetic data only. | [Demo](https://vitalforge360.ganeshanandam.space/) |
+| **Soil2Satellite** | Crop-rotation decision support using NASA Earth observations, SoilGrids, explainable scoring, FastAPI and Next.js. | [Visit project](https://soil2satellite.ganeshanandam.space/) |
+| **SriBodh** | Gamified GATE CS learning platform in development, with interactive operating systems learning experiences and automated tests. | [Visit project](https://sribodh-os-alpha.vercel.app/) |
+| **VitalForge PreventPath 360** | Preventive healthcare decision-support prototype with explainable care-gap rules, consent-aware outreach and evaluation using synthetic data only. | [Visit project](https://vitalforge360.ganeshanandam.space/) |
 | **QRFlux** | Offline-first local-network file transfer with Flutter, QR pairing and desktop companion. | [Source](https://github.com/Ganesh-anandam/qrflux) |
 | **Ready / Response** | Android-first disaster preparedness companion with offline checklists, family plans and location utilities. | [Source](https://github.com/Ganesh-anandam/disaster_survival_guide) |
-| **VAYUDUTA** | Environmental intelligence product concept focused on location-aware air quality, weather and household guidance. | [Demo / concept](https://vayu-duta.cloud.run/) |
+| **VAYUDUTA** | Environmental intelligence product concept focused on location-aware air quality, weather and household guidance. | [Visit project](https://vayu-duta.cloud.run/) |
 
-Private project source is not publicly accessible. Demo availability may vary.
+**Soil2Satellite, SriBodh, VitalForge360 and VAYUDUTA are personal projects with private source repositories.** Public links showcase the applications only; source code is not available for distribution. Demo availability may vary. SriBodh is an alpha deployment.
 
 <details>
 <summary><strong>More about my applied ML experience</strong></summary>
