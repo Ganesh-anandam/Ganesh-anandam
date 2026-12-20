@@ -1,104 +1,114 @@
-<h1 align="center">Hi 👋, I'm Ganesha S</h1>
-<h3 align="center">Full-Stack Developer & Applied ML Engineer | React.js · Next.js · Flutter · Flask · Python</h3>
+<h1 align="center">Ganesha S</h1>
+<p align="center"><strong>Full-Stack Software Engineer · Applied ML · AI Application Development</strong></p>
+<p align="center">Building practical, reliable web and mobile products — from data and APIs to user experience.</p>
 
 <p align="center">
-  <a href="https://ganesh-anandam.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/ganesh-anandam/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://leetcode.com/Ganesh_anandam/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="mailto:ganesh849894@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://ganeshanandam.space/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/ganesh-anandam/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"/></a>
+<a href="https://leetcode.com/u/Ganesh_anandam/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="mailto:ganesh849894@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
----
+## About
 
-### 🧭 About Me
+I'm a freelance software engineer and MCA graduate (BMS Institute of Technology & Management, February 2026) with experience across full-stack development, applied machine learning and AI integration.
 
-I build full-stack products end-to-end — then make them smarter.
+- 1.5+ years of hands-on development experience across startup, freelance and project work.
+- Built web and mobile applications with React, Next.js, Flutter, Python and REST APIs.
+- Trained, tuned and evaluated a crop recommendation model; worked on fertilizer recommendation workflows and cloud deployment.
+- Interested in evidence-grounded AI, reliable backend systems, accessible interfaces and software quality.
+- Open to full-time Software Engineer, Full-Stack Developer, AI Application Developer and Applied ML opportunities in India or remote.
 
-Over 1.5+ years of hands-on experience, I've shipped **6 Flutter mobile apps**, **2 full-stack web platforms**, and **3 React/Next.js frontends**. The work I'm proudest of isn't the UI — it's the systems underneath: a crop recommendation model I trained, tuned, and evaluated myself, and LLM-powered features I designed and shipped into production apps, not just prototyped.
+## Selected projects
 
-- 🔭 Currently working as a **Freelance Software Engineer** — building and maintaining web & mobile products with integrated AI features for clients
-- 🎓 MCA graduate — BMS Institute of Technology & Management (Feb 2026)
-- 🌱 Sharpening algorithms & data structures daily — **289+ LeetCode problems solved** (81 Easy, 160 Medium, 48 Hard) and counting
-- 🤖 Building with LLMs — LangChain, RAG, and prompt engineering, shipped into real apps
-- 💬 Ask me about full-stack architecture, applied ML, or LLM/GenAI integration
-- 📍 Based in Bengaluru, India — open to Hyderabad, remote, or hybrid roles
-- 🎯 Open to: Full-Stack Developer · Applied ML Engineer · SDE · FDE · Data Analyst roles
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| **Soil2Satellite** | Crop-rotation decision support using NASA Earth observations, SoilGrids, explainable scoring, FastAPI and Next.js. | [Demo](https://soil2satellite.ganeshanandam.space/) |
+| **SriBodh** | Gamified GATE CS learning platform in development, with interactive operating systems learning experiences and automated tests. | Private development |
+| **VitalForge PreventPath 360** | Preventive healthcare decision-support prototype with explainable care-gap rules, consent-aware outreach and evaluation using synthetic data only. | [Demo](https://vitalforge360.ganeshanandam.space/) |
+| **QRFlux** | Offline-first local-network file transfer with Flutter, QR pairing and desktop companion. | [Source](https://github.com/Ganesh-anandam/qrflux) |
+| **Ready / Response** | Android-first disaster preparedness companion with offline checklists, family plans and location utilities. | [Source](https://github.com/Ganesh-anandam/disaster_survival_guide) |
+| **VAYUDUTA** | Environmental intelligence product concept focused on location-aware air quality, weather and household guidance. | [Demo / concept](https://vayu-duta.cloud.run/) |
 
----
+Private project source is not publicly accessible. Demo availability may vary.
 
-### ⚙️ What I Do
+<details>
+<summary><strong>More about my applied ML experience</strong></summary>
 
-**Full-stack development**
-Designing and building complete products — from database schema to deployed API to responsive UI — with React.js, Next.js, Flutter, Flask, MongoDB, and REST APIs.
+- Crop recommendation: model training, tuning and evaluation using soil and climate parameters.
+- Fertilizer recommendation: complementary decision-support workflows.
+- AI application development: LLM integration and prompt engineering.
+- Current learning focus: retrieval-augmented generation (RAG), vector search, model evaluation and reliable AI deployment.
 
-**Applied ML**
-Building, evaluating, and deploying models that solve real problems — not just calling a pre-trained API and calling it done.
+</details>
 
-**LLM / GenAI integration**
-Designing features around language models that actually ship, with real attention to cost, latency, and reliability.
+## Technical toolkit
 
-**Cloud & DevOps**
-Deploying and maintaining production systems on AWS (EC2, S3, Lambda, RDS), with working knowledge of Docker.
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, JavaScript, TypeScript, C++ |
+| Frontend & mobile | React, Next.js, Flutter, HTML, CSS |
+| Backend | FastAPI, Flask, REST APIs |
+| Databases | PostgreSQL, MySQL, MongoDB |
+| AI & data | Applied ML, Pandas, LangChain, LLM integration, prompt engineering |
+| Cloud & engineering | AWS, Vercel, Docker, Linux, Git, automated testing |
+| Developer tools | Claude Code, GitHub Copilot, Cursor, Power BI |
 
----
-
-### 🛠️ Tech Stack
-
-**Languages & Frameworks**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Databases**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Cloud & Tools**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-**AI / ML / GenAI**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-Claude Code · GitHub Copilot · Cursor · RAG · Prompt Engineering
-
----
-
-### 📌 Featured Projects
-
-- **Crop Recommendation System** — ML model trained and tuned to recommend crops based on soil/climate parameters, deployed on AWS with PostgreSQL, running on an automated schedule at production scale.
-- **Fertilizer Recommendation System** — Recommends fertilizers based on crop parameters and soil data, built alongside the crop recommendation pipeline.
-- **Full-Stack Web Platform** — End-to-end web application built with React.js/Next.js, Flask, and MongoDB.
-- **Flutter Mobile App (Full-Stack)** — Mobile app built with Flutter, Flask & MongoDB, including an admin dashboard for app management.
-
----
-
-### 🏅 Certifications
-
-- IBM Data Science (Sep 2024)
-- Google AI Essentials (Sep 2025)
-- Generative AI Fundamentals (Feb 2026)
-- Google Cloud Skills Boost — Introduction to LLMs, Introduction to Generative AI, MLOps for Generative AI, MLOps with Agent Platform: Model Evaluation, Responsible AI (Jul 2026)
-
----
-
-### 📫 Let's Connect
+## Problem solving
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ganesh-anandam/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin"/></a>
-  <a href="mailto:ganesh849894@gmail.com"><img src="https://img.shields.io/badge/Email-Reach_Out-red?style=flat-square&logo=gmail"/></a>
-  <a href="https://ganesh-anandam.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-black?style=flat-square&logo=vercel"/></a>
+<a href="https://leetcode.com/u/Ganesh_anandam/">
+<img alt="Live LeetCode statistics — click to view profile" src="https://leetcard.jacoblin.cool/Ganesh_anandam?theme=unicorn&font=Roboto&ext=heatmap" />
+</a>
+</p>
+
+**LeetCode snapshot — December 20, 2026:** 7 badges · 100 Days Badge (2026) · Global rank 297,863.
+
+| Practice area | Problems |
+| --- | ---: |
+| Arrays | 220 |
+| Strings | 112 |
+| Hash tables | 85 |
+| Dynamic programming | 75 |
+| Backtracking | 22 |
+
+Topic counts overlap. Visit my [LeetCode profile](https://leetcode.com/u/Ganesh_anandam/) for the current unique total and difficulty breakdown.
+
+## GitHub activity
+
+<p align="center">
+<a href="https://github.com/Ganesh-anandam">
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Ganesh-anandam&theme=transparent&hide_border=true" />
+</a>
+</p>
+
+[View contribution activity and repositories](https://github.com/Ganesh-anandam?tab=repositories)
+
+## Achievements & learning
+
+- **NASA Space Apps Challenge 2026 — Galactic Problem Solver**, Bengaluru local event (November 2026).
+- **IBM Data Science** — September 2024.
+- **Google AI Essentials** — September 2025.
+- **Generative AI Fundamentals** — February 2026.
+- **Google Cloud Skills Boost** — LLMs, Generative AI, MLOps, Model Evaluation and Responsible AI (July 2026).
+
+<details>
+<summary><strong>Engineering interests</strong></summary>
+
+- Explainable AI and data-grounded decision support
+- Backend architecture, API reliability and testing
+- Offline-first mobile applications
+- Interactive education and algorithm visualization
+- Cloud deployment, security and performance
+
+</details>
+
+---
+
+<p align="center">
+<strong>Let's build useful software.</strong><br/>
+<a href="https://ganeshanandam.space/">Portfolio</a> ·
+<a href="https://ganesh-anandam.vercel.app/">Alternate portfolio</a> ·
+<a href="https://www.linkedin.com/in/ganesh-anandam/">LinkedIn</a> ·
+<a href="mailto:ganesh849894@gmail.com">Email</a>
 </p>
